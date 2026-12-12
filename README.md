@@ -1,1 +1,0 @@
-# Red_Hat_course
